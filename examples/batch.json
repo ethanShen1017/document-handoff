@@ -1,0 +1,7 @@
+{
+  "documents": [
+    {"file": "rain.txt", "title": "Rain gauge notes", "section": "Garden", "review": "confirmed", "attachments": ["weekly.csv"]},
+    {"file": "shade.txt", "title": "Shade & growth", "section": "Garden", "review": "pending", "attachments": ["weekly.csv"]},
+    {"file": "shelf.txt", "title": "Shelf measurement", "section": "Workshop", "review": "ambiguous", "attachments": []}
+  ]
+}
